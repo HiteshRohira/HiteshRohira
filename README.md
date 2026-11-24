@@ -7,6 +7,7 @@ I build web apps, desktop apps, games, CLI tools and everything else
 | Project | What it is | Stack |
 | --- | --- | --- |
 | **[ReVLC](https://github.com/HiteshRohira/ReVLC)** · [site](https://revlc.vercel.app) | A modern, lightweight media player built on libVLC, working toward full VLC feature parity with a cleaner, faster UI. Alpha builds available. | Rust · Tauri · Svelte |
+| **[Loadside](https://github.com/HiteshRohira/loadside)** | Sideload IPAs on your iPhone from a Mac with your own Apple ID, no Xcode, then forget about it: a background service re-signs apps over Wi-Fi before they expire. Guided setup, menu bar panel, tweak injection and a CLI. | Rust · Swift · SwiftUI |
 | **[Mirage](https://github.com/HiteshRohira/Mirage)** | A fast, quiet Android TV home screen with AirPlay built in: iPhone and Mac can mirror, play video and stream music to the TV, and any phone becomes a remote from a page the TV hosts. No ads, accounts or telemetry. | Java · Kotlin · C |
 | **[Mettro](https://github.com/HiteshRohira/mettro)** | A fast, modern metro companion for iOS, starting with Delhi Metro. Save a trip once, then take it in one tap: it works out which way you're going from where you're standing. | TypeScript · React Native · Expo |
 | **[Farebi](https://github.com/HiteshRohira/farebi)** · [play](https://farebi.vercel.app) | Realtime party games for solo play or 3–20 player rooms: *Who's That?*, *Truth or Lie*, and *Impostor*. Share a six-character code and play. | TypeScript |
